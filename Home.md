@@ -118,17 +118,3 @@ id;celular;plano;status;preferencias;endereco;itens;valorTotal;pagamentos;protoc
 | T5 | FA3 (abandono) | cartão vencido e resposta `n` | Status permanece **AGUARDANDO_PAGAMENTO** no CSV |
 | T6 | Preferências | `VEGETARIANO` | Somente pratos vegetarianos são listados |
 | T7 | Cancelamento | digitar `sair` | Encerra sem erro |
-
-## 6. Como executar
-
-Requisitos: JDK 17 ou superior.
-
-```bash
-# Linux / macOS
-./compilar-e-executar.sh
-
-# Windows
-compilar-e-executar.bat
-```
-
-Para fixar o código do SMS simulado em demonstrações: `SMS_CODIGO_FIXO=123456 ./compilar-e-executar.sh` (Windows: `set SMS_CODIGO_FIXO=123456`). Cartão válido para teste: `4111111111111111`, validade futura, CVV de 3 dígitos. Cartão terminado em `0000` é recusado (FA3).
