@@ -132,12 +132,3 @@ compilar-e-executar.bat
 ```
 
 Para fixar o código do SMS simulado em demonstrações: `SMS_CODIGO_FIXO=123456 ./compilar-e-executar.sh` (Windows: `set SMS_CODIGO_FIXO=123456`). Cartão válido para teste: `4111111111111111`, validade futura, CVV de 3 dígitos. Cartão terminado em `0000` é recusado (FA3).
-
-## 7. Roteiro do vídeo (5 a 8 min)
-
-1. **(1 min)** Apresentar o caso de uso e o Diagrama de Sequência (Home da Wiki).
-2. **(2 min)** Mostrar a estrutura de pacotes e relacionar fronteira → controle → entidades com o diagrama de classes; abrir `AssinaturaController` ao lado do diagrama e mostrar a correspondência mensagem → método (seção 2).
-3. **(1 min)** Mostrar a Lei de Demeter na prática: `Assinatura.adicionarItensAoPedido` → `Pedido.adicionarItens` e `Assinatura.registrarPagamento` → `new Pagamento`.
-4. **(2 min)** Demonstrar o **fluxo principal** rodando (T1) e abrir `assinaturas.csv`.
-5. **(2 min)** Demonstrar **FA1, FA2 e FA3** (T2, T3, T4/T5), apontando o ramo `alt` correspondente no diagrama e no código.
-6. Fechar com o README e a pasta `data/`.
